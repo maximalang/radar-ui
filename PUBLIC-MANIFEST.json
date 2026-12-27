@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "purpose": "Public source allowlist; four owner-approved generic React UI leaves",
+  "files": [
+    {
+      "path": ".github/workflows/check.yml",
+      "sha256": "2d2cd8c4d4de024577c305fa63ca5d66b87079d7fa2491feb7666d9610ea57aa",
+      "bytes": 601
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5831d0e0cc7452e06207a2df9a1b7de8df31fbbd46d038f647537b27766f06a3",
+      "bytes": 39
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "05125db6fa566d902a628e4d239bcd5e0ce925b903ab3b295bb42ba3252271da",
+      "bytes": 6850
+    },
+    {
+      "path": "README.md",
+      "sha256": "47082266fc3e980015f06d53a6df8d9cf4f69b3b1ca33824ba70d42b61178eaf",
+      "bytes": 1839
+    },
+    {
+      "path": "examples/demo.mjs",
+      "sha256": "bd1f4b9068efa1560a37700135f394841d4abd601025b00f99f60d7ccd17792d",
+      "bytes": 945
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "e66d115aac8a3d52861174ef0ed8c6adabc4ababdf75c49f22fcf1aa429278c3",
+      "bytes": 32524
+    },
+    {
+      "path": "package.json",
+      "sha256": "1cadb7fdedad054f3057ed0373cde39fd21c46781387be102cb8cf0186586301",
+      "bytes": 1684
+    },
+    {
+      "path": "scripts/verify-boundary.mjs",
+      "sha256": "798be57d1858d43a3908e43312558c3579e12a9fa0114952a46bd19f6db6c08f",
+      "bytes": 2488
+    },
+    {
+      "path": "src/confirm-submit.tsx",
+      "sha256": "1fb8ebe207c83db078406a394900fc81d26d1dc47f32953cb03c9e94e3214548",
+      "bytes": 1685
+    },
+    {
+      "path": "src/form-submit-button.tsx",
+      "sha256": "9aa50ec3be17818be022d43f48046341c09e25bb4c53327d3800bac289991563",
+      "bytes": 743
+    },
+    {
+      "path": "src/product-error-state.tsx",
+      "sha256": "d1e7a1ddec7bf9c60939046e4be53958d3ab5e0b69393e01b525edbb620faa0f",
+      "bytes": 1080
+    },
+    {
+      "path": "src/settings-section.tsx",
+      "sha256": "4ce303654788b17c84acf7c52256624a7e8a0ef11a1a835e64dbe6337ba883bc",
+      "bytes": 861
+    },
+    {
+      "path": "test/dom.test.mjs",
+      "sha256": "d9f5b29d64c5aa704fa3ddbd3aa82d52beb4bdaa0de6dc7fa58b803108a4d048",
+      "bytes": 2634
+    },
+    {
+      "path": "test/ssr.test.mjs",
+      "sha256": "114ee27ea4ff869ff6c20aea74b8307da9b8a98c8bc83cba30410e5d6bf0bbdf",
+      "bytes": 1935
+    },
+    {
+      "path": "tsconfig.build.json",
+      "sha256": "3e343106e8e206309e1849b55437e9b8dc9b2a727e022bea34078dbdd9e86bdf",
+      "bytes": 503
+    }
+  ],
+  "manifestSelfExcluded": true,
+  "gitHistoryIncluded": false,
+  "dependencyNodes": 74
+}

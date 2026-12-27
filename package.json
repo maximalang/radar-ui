@@ -1,0 +1,66 @@
+{
+  "name": "@recruiter-radar/ui",
+  "version": "0.1.0",
+  "private": true,
+  "license": "LicenseRef-MAX-NC-NC-1.0",
+  "type": "module",
+  "description": "Generic React presentation primitives; no product domain dependencies.",
+  "exports": {
+    "./settings-section": {
+      "types": "./src/settings-section.tsx",
+      "default": "./src/settings-section.tsx"
+    },
+    "./product-error-state": {
+      "types": "./src/product-error-state.tsx",
+      "default": "./src/product-error-state.tsx"
+    },
+    "./form-submit-button": {
+      "types": "./src/form-submit-button.tsx",
+      "default": "./src/form-submit-button.tsx"
+    },
+    "./confirm-submit": {
+      "types": "./src/confirm-submit.tsx",
+      "default": "./src/confirm-submit.tsx"
+    }
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "verify": "node scripts/verify-boundary.mjs",
+    "build": "npm run verify && tsc -p tsconfig.build.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "demo": "npm run build && node examples/demo.mjs"
+  },
+  "peerDependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "jsdom": "20.0.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "typescript": "5.9.3"
+  },
+  "typesVersions": {
+    "*": {
+      "settings-section": [
+        "src/settings-section.tsx"
+      ],
+      "product-error-state": [
+        "src/product-error-state.tsx"
+      ],
+      "form-submit-button": [
+        "src/form-submit-button.tsx"
+      ],
+      "confirm-submit": [
+        "src/confirm-submit.tsx"
+      ]
+    }
+  }
+}

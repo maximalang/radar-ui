@@ -1,0 +1,9 @@
+# Radar UI — generic React presentation primitives
+
+Four independent UI primitives: section composition, a safe error presentation, a submit button, and a two-step confirmation button. They accept only UI props and event callbacks. They do not authenticate, call an API, access storage, read environment variables, or implement authorization. The private application owns all server actions, validation, authorization, domain text and CSS classes.
+
+Use the explicit subpath exports from a React 19.2.4 application. The local private Next app transpiles the source package; no barrel combines server-compatible and client-only modules. Build/test with Node 22 and `npm ci --ignore-scripts` then `npm test` in an independently locked repository. `npm run demo` outputs a static synthetic HTML preview; it performs no network request and uses no real customer data.
+
+The four primitives and repository-owned material are source-available under the [MAX-NC-NC-1.0 license](LICENSE): noncommercial use only, NO CLAUDE. Commercial use requires a separate express written license; the NO CLAUDE exclusion remains. This is not an OSI open-source license. Third-party dependencies retain their respective licenses and notices, including React and ReactDOM (MIT); dependency code is not vendored here. The package remains `private: true` to prevent accidental npm publication. No vendor graphics, brand assets, product routes, private contracts, backend, source maps, environment or deployment configuration are included. In particular React Bits source remains outside this package.
+
+A UI package is not a security sandbox: reviewed public JavaScript later bundled in the private same-origin app has browser privileges. The private app must admit only reviewed, exact integrity-pinned artifacts and retain all server authorization independently.
